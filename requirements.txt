@@ -1,0 +1,4 @@
+# Core pipeline uses only the Python standard library.
+pytest>=8.0
+# Optional LLM path uses the standard-library HTTP client; no OpenAI package required.
+
